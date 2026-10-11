@@ -1,0 +1,7 @@
+MindBridge Health demo
+
+This project is a React + TypeScript + Tailwind CSS application built with Vite.
+
+Run locally with npm install followed by npm run dev. For production, run npm run build; Vite writes the deployable site to dist/.
+
+See README.md for Vercel deployment settings. The app uses mock/demo data and is not a clinical system.
